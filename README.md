@@ -7,11 +7,11 @@ Olá! Eu sou o Hanzo. Seja bem vindo ao meu perfil do GitHub. :) Sou um desenvol
 ## 📁 Principais Projetos
 
 [Hanzo's Community](https://www.discord.gg/fykQ3qBdsx) - Minha comunidade do Discord, focada em criação de jogos e de coisas da internet no geral.  
-[hanzo](https://www.youtube.com/@ElHanzooo) - Meu canal do YouTube
+[hanzo](https://www.youtube.com/@ElHanzooo) - Meu canal do YouTube.
 
 ## 🧠 Habilidades
 
-Usando C#, consigo criar essas coisas:
+**Usando C#**, consigo criar essas coisas:
 - 🎮 Jogos (com Godot Engine)
 - 🌐 Serviços front-end (com Blazor)
 - 🌐 Serviços back-end (com ASP.NET MVC)
