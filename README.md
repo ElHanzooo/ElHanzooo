@@ -14,13 +14,13 @@ Olá! Eu sou o Hanzo. Seja bem vindo ao meu perfil do GitHub. :) Sou um desenvol
 **Usando C#**, consigo criar essas coisas:
 - 🎮 Jogos (com Godot Engine)
 - 🌐 Aplicações web e APIs (com ASP.NET Core)
+- 🗄️ Banco de dados relacionais (com Entity Framework Core)
 - 🤖 Bots para o Discord (com NetCord)
 
 Além disso, também quero me especializar em:
 - 🔒 Cybersegurança
 - ⚡ Otimização de código
 - ☁️ Hospedagem em nuvem (com AWS)
-- 🐘 Banco de dados (com PostgreSQL)
 - 🧩 Extensões de navegador (com manifest.json)
 - 🌐 Aplicativos multiplataforma (com .NET MAUI)
 - 🐳 Aprofundar meus conhecimentos em Docker
