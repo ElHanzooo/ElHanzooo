@@ -24,3 +24,4 @@ Além disso, também quero me especializar em:
 - 🧩 Extensões de navegador (com manifest.json)
 - 🌐 Aplicativos multiplataforma (com .NET MAUI)
 - 🐳 Aprofundar meus conhecimentos em Docker
+- 🧅 Arquitetura Limpa, Arquitetura Cebola e Arquitetura Hexagonal
