@@ -2,7 +2,7 @@
 
 ## 👋 Me Apresentando
 
-Olá! Eu sou o Hanzo. Seja bem vindo ao meu perfil do GitHub. :) Sou um desenvolvedor C# com interesse principal em criação de games e de serviços web.
+Olá! Eu sou o Hanzo. Seja bem vindo ao meu perfil do GitHub. :) Sou um desenvolvedor C# com interesse principal em criação de games e de aplicações web.
 
 ## 📁 Principais Projetos
 
