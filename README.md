@@ -26,3 +26,4 @@ Além disso, também quero me especializar em:
 - 🐳 Aprofundar meus conhecimentos em Docker
 - 🤖 Agentes de IA (com Microsoft Agent Framework)
 - 🧪 Testes unitários (com xUnit)
+- 💬 WebSockets (com SignalR)
