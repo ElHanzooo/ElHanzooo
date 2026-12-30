@@ -16,6 +16,7 @@ Olá! Eu sou o Hanzo. Seja bem vindo ao meu perfil do GitHub. :) Sou um desenvol
 - 🌐 Aplicações web e APIs (com ASP.NET Core)
 - 🗄️ Banco de dados relacionais (com Entity Framework Core)
 - 🤖 Bots para o Discord (com NetCord)
+- 🧪 Testes unitários (com xUnit)
 
 Além disso, também quero me especializar em:
 - 🔒 Cybersegurança
@@ -25,5 +26,4 @@ Além disso, também quero me especializar em:
 - 🌐 Aplicativos multiplataforma (com .NET MAUI)
 - 🐳 Aprofundar meus conhecimentos em Docker
 - 🤖 Agentes de IA (com Microsoft Agent Framework)
-- 🧪 Testes unitários (com xUnit)
 - 💬 WebSockets (com SignalR)
