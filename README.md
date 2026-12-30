@@ -22,7 +22,7 @@ Além disso, também quero me especializar em:
 - 🔒 Cybersegurança
 - ⚡ Otimização de código
 - ☁️ Hospedagem em nuvem (com AWS)
-- 🧩 Extensões de navegador (com manifest.json)
+- 🧩 Extensões de navegador (com Blazor.BrowserExtension)
 - 🌐 Aplicativos multiplataforma (com .NET MAUI)
 - 🐳 Aprofundar meus conhecimentos em Docker
 - 🤖 Agentes de IA (com Microsoft Agent Framework)
