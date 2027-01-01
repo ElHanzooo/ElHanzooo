@@ -20,6 +20,7 @@ Olá! Eu sou o Hanzo. Seja bem vindo ao meu perfil do GitHub. :) Sou um desenvol
 Além disso, também quero me especializar em:
 - 🔒 Cybersegurança
 - ⚡ Otimização de código
+- 🔄 Assincronismo
 - ☁️ Hospedagem em nuvem (com AWS)
 - 🧩 Extensões de navegador (com Blazor.BrowserExtension)
 - 🌐 Aplicativos multiplataforma (com .NET MAUI)
